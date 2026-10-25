@@ -40,6 +40,8 @@ This pack owns **KineFX animation end to end**: FBX character import, MotionClip
 5. `fix_weights(path, comment, normalize, prune_below, max_influences, smooth_iterations)` — repairs weights without recapturing (neighbour smoothing loop, then `capturecorrect`) and returns before/after summaries. Map validator findings to arguments: weight_sum_not_one -> `normalize`, negative_weights -> `prune_below=0`, excess_influences -> `max_influences=4`, small unweighted_points patches -> `smooth_iterations=3`. Large holes: recapture.
 6. `deform_skin(rest, capture_pose, animated_pose, comment)` — deforms and measures whether the mesh really moved.
 
+Rigid parts (packed pieces) captured with `kinefx::capturepackedgeo` by attribute: the skin's `name` must be a **prim** attribute matching the joint names. Copy to Points leaves `name` on points, which matches nothing - no `boneCapture` is written and no warning is raised. Check the capture output (`weight_stats`) before `deform_skin`.
+
 ## APEX graphs
 
 - `apex_graph_info(path)` — structure, callbacks, ports, errors. `nodes=True` (with `pattern`, `parms`) lists nodes.

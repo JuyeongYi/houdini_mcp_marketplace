@@ -98,14 +98,24 @@ Wrangles are for real VEX work - per-element values, geometry edits, logic. To o
 
 ## Type pitfalls that fail compilation
 
-- `point()`, `prim()` and friends are overloaded by return type. Passing them
-  straight into `len()`, `distance()` or `setpointattrib()` is ambiguous.
-  Assign to a typed variable first:
+- Functions overloaded only by return type - `point`, `prim`, `vertex`,
+  `detail`, `rand`, `noise`, `ident`, `array` - are ambiguous when passed
+  straight into another overloaded function (`lerp`, `len`, `distance`,
+  `push`, `addpoint`, `setpointattrib`, a matrix product). Assign to a typed
+  variable first, or cast (`vector(rand(@ptnum))`):
 
   ```c
   vector p = point(0, "P", pt);
   float d = distance(p, v@P);
+  vector r = rand(@ptnum);
+  vector c = lerp({0, 0, 0}, {1, 1, 1}, r);
+  matrix3 m = ident();
   ```
+- Use `M_PI`, not `$PI`. `$PI` is a Houdini variable expanded before compile,
+  not VEX.
+- There is no `smoothstep`; use `smooth(min, max, value)`.
+- Compile errors from `validate_vex` / `create_wrangle` carry a `Hint:` line
+  for these common cases - read it before rewriting.
 - `foreach` over an array literal does not compile; declare a typed array
   variable and loop over it.
 - Declare array types explicitly (`int nbrs[] = neighbours(0, @ptnum);`).

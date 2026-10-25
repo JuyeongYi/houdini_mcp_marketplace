@@ -23,6 +23,7 @@ Work from the symptom to the cause. Prefer reading tools; change nothing until t
 - `geometry_over_time(path, frames=[...], attribs=["v"])` — point counts, bounding box, attribute ranges and NaN per frame, with flags for sudden jumps (explosions). It does not move the playhead.
 - `measure_geometry(path, code, outputs, frames=[...])` for a metric of your own over time (e.g. pin motion, seam continuity).
 - Any geometry tool takes `frame=` to read a single frame.
+- A SOP Solver (or anything behind a Timeshift) can keep returning its cached result after you change what is upstream. Reset it with `press_button(<solver>, "resimulate")` (Reset Simulation), then read again.
 
 ## Slow scenes
 

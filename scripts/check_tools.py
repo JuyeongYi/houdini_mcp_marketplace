@@ -77,6 +77,8 @@ def check_catalog() -> list[str]:
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
     names = {entry["name"] for entry in catalog["plugins"]}
     for entry in catalog["plugins"]:
+        if not isinstance(entry["source"], str):
+            continue  # external plugin (git-subdir, github ...): it lives and is checked in its own repo
         folder = ROOT / entry["source"]
         manifest = folder / ".claude-plugin" / "plugin.json"
         if not manifest.is_file():

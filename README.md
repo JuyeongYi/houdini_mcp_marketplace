@@ -62,6 +62,7 @@ plugins/<플러그인>/
 | `houdini-mcp-cop` | `houdini_mcp_cop` | `copernicus-textures` | |
 | `houdini-mcp-top` | `houdini_mcp_top` | `pdg-cooking` | |
 | `houdini-mcp-groom` | `houdini_mcp_groom` | `groom-inspection` | |
+| `khouwledge` | - (외부 저장소 [khouwledge-plugin](https://github.com/JuyeongYi/khouwledge-plugin), khouwledge MCP 서버 연결) | `khouwledge-query`, `khouwledge-judge` | |
 
 ## 툴과 어긋나지 않게
 

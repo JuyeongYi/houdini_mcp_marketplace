@@ -30,7 +30,7 @@ Wrangle code goes through `create_wrangle` / `update_wrangle` (vex package) - th
 
 | Goal | Tools |
 |---|---|
-| Assembly | `merge_sops` - per-input counts and `attribute_mismatch` (an attribute on only some inputs is filled with defaults: a `Cd` on one input turns the others black) |
+| Assembly | `merge_sops` - per-input counts and `attribute_mismatch` (an attribute on only some inputs is filled with defaults: a `Cd` on one input turns the others black; an `orient` on only some inputs gives the others a zero quaternion, and Copy to Points then makes their copies vanish - the viewport looks empty) |
 | Instancing | `copy_to_points` (`pack=True` for many copies) |
 | Loops (for-each, repeat) | `create_loop_block` |
 | Attributes with a meaning | `create_attributes` (constant values, several at once, each with class / data type / optional type info), `set_attrib_typeinfo` (fix the meaning of existing attributes) |

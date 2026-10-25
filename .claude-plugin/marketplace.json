@@ -191,6 +191,15 @@
         "hair",
         "haircard"
       ]
+    },
+    {
+      "name": "khouwledge",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/JuyeongYi/khouwledge-plugin.git",
+        "path": "plugins/khouwledge"
+      },
+      "description": "Connects the khouwledge MCP server (Houdini docs knowledge) and ships its usage skills: khouwledge-query (docs lookup) and khouwledge-judge (image judgement with the local vision model)."
     }
   ]
 }
