@@ -1,8 +1,8 @@
-"""Check that every tool a skill or subagent names still exists in the Houdini MCP tool packs.
+"""Check that every tool a subagent names still exists in the Houdini MCP tool packs.
 
 Plugins and tools live in different repositories. Nothing else ties them together: a tool can
-be renamed in HoudiniMCP and the skill that teaches it keeps compiling, so this script is the
-seam. It reads the tool inventory straight from the HoudiniMCP source (its own AST scanner,
+be renamed in HoudiniMCP and the agent that uses it still loads, so this script is the
+seam (the skills live in HoudiniMCP and are checked by its tests/core/test_skills.py). It reads the tool inventory straight from the HoudiniMCP source (its own AST scanner,
 `scripts/gen_pack_readmes.py`, no Houdini needed) and scans every Markdown file under
 `plugins/` for backticked snake_case identifiers.
 
@@ -35,7 +35,7 @@ CATALOG = ROOT / ".claude-plugin" / "marketplace.json"
 ALLOWLIST = ROOT / "scripts" / "tool_check_allowlist.txt"
 
 TOKEN = re.compile(r"`([a-z][a-z0-9]*(?:_[a-z0-9]+)+)`")
-"""A backticked lowercase identifier with at least one underscore - how skills name tools."""
+"""A backticked lowercase identifier with at least one underscore - how agents name tools."""
 
 
 def inventory(mcp_repo: Path) -> tuple[set[str], set[str], set[str]]:
@@ -128,7 +128,7 @@ def main() -> int:
     referenced = set().union(*used.values()) if used else set()
     print(f"inventory: {len(tools)} tools, {len(args)} arguments, {len(keys)} packages from {parsed.mcp_repo}")
     print(f"plugins reference {len(referenced)} distinct tools; "
-          f"{len(tools - referenced)} tools are not mentioned by any skill or agent")
+          f"{len(tools - referenced)} tools are not mentioned by any agent")
     for problem in problems:
         print("FAIL", problem)
     if problems:

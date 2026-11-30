@@ -1,8 +1,8 @@
 {
   "name": "houdini-mcp-base",
   "displayName": "Houdini MCP - Base",
-  "version": "0.2.4",
-  "description": "Skills and a read-only auditor for the base tool pack (houdini_mcp_base): visual review with snapshots and videos, and scene debugging.",
+  "version": "0.3.0",
+  "description": "Read-only scene auditor subagent for the base tool pack (houdini_mcp_base).",
   "author": {
     "name": "JuyeongYi",
     "url": "https://github.com/JuyeongYi"

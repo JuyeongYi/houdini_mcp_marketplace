@@ -1,8 +1,8 @@
 {
   "name": "houdini-mcp-dop-rbd",
   "displayName": "Houdini MCP - RBD",
-  "version": "0.2.5",
-  "description": "Skill and diagnostic subagent for RBD destruction: preparing pieces, constraints and reading simulations with the houdini_mcp_dop_rbd tools.",
+  "version": "0.3.0",
+  "description": "Diagnostic subagent for RBD destruction: pieces, constraints and simulations, using the houdini_mcp_dop_rbd tools.",
   "author": {
     "name": "JuyeongYi",
     "url": "https://github.com/JuyeongYi"

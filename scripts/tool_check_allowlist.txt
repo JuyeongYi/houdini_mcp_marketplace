@@ -1,22 +1,3 @@
-# Backticked snake_case names in skills/agents that are not Houdini MCP tools or arguments.
+# Backticked snake_case names in agents that are not Houdini MCP tools or arguments.
 # One per line. Keep this short: a name belongs here only when it is a node name used as an
 # example, a Houdini node type, or another identifier that is deliberately not a tool.
-block_begin
-block_end
-brick_maker
-color_reason
-color_warning
-data_type
-flag_pin_edge
-kma_pyroshader
-rop_image
-wall_body
-attribute_mismatch
-all_verified
-existing_normals
-missing_channel_parms
-unresolved_channel_refs
-# report_issue kind values
-wrong_result
-unclear_doc
-missing_tool

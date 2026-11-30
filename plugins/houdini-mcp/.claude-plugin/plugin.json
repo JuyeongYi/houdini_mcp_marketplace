@@ -1,8 +1,8 @@
 {
   "name": "houdini-mcp",
   "displayName": "Houdini MCP",
-  "version": "0.2.6",
-  "description": "Connects Claude Code to the MCP server running inside Houdini (houdini_mcp) and teaches the working rules for driving a live Houdini session.",
+  "version": "0.3.0",
+  "description": "Connects Claude Code to the MCP server running inside Houdini (houdini_mcp). The server also provides the skills that teach its tools.",
   "author": {
     "name": "JuyeongYi",
     "url": "https://github.com/JuyeongYi"
