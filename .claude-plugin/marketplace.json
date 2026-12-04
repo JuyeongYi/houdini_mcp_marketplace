@@ -5,7 +5,7 @@
     "url": "https://github.com/JuyeongYi"
   },
   "description": "Claude Code plugins for Houdini MCP (https://github.com/JuyeongYi/HoudiniMCP): the MCP server connection and subagents. The skills come from the MCP server itself.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "plugins": [
     {
       "name": "houdini-mcp",
@@ -62,15 +62,6 @@
         "rbd",
         "destruction"
       ]
-    },
-    {
-      "name": "khouwledge",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/JuyeongYi/khouwledge-plugin.git",
-        "path": "plugins/khouwledge"
-      },
-      "description": "Connects the khouwledge MCP server (Houdini docs knowledge) and ships its usage skills: khouwledge-query (docs lookup) and khouwledge-judge (image judgement with the local vision model)."
     }
   ]
 }

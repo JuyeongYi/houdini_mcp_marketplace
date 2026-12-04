@@ -37,6 +37,15 @@ English: [README.en.md](README.en.md)
 스킬만 담던 플러그인(sop, vex, mat, lop, hda, rig, chop, io, cop, top, groom)은 카탈로그에서 뺐다. 설치해 두었다면
 `/plugin uninstall houdini-mcp-sop@houdini-mcp` 처럼 지운다.
 
+`khouwledge` 플러그인도 카탈로그에서 뺐다. 자체 마켓플레이스
+[khouwledge-plugin](https://github.com/JuyeongYi/khouwledge-plugin) 에서 설치한다:
+
+```text
+/plugin uninstall khouwledge@houdini-mcp
+/plugin marketplace add JuyeongYi/khouwledge-plugin
+/plugin install khouwledge@khouwledge
+```
+
 ## 플러그인
 
 ```
@@ -52,7 +61,6 @@ plugins/<플러그인>/
 | `houdini-mcp-render` | `houdini_mcp_render` | 서브에이전트 `render-qc` |
 | `houdini-mcp-dop` | `houdini_mcp_dop` | 서브에이전트 `simulation-debugger` |
 | `houdini-mcp-dop-rbd` | `houdini_mcp_dop_rbd` | 서브에이전트 `rbd-diagnostician` |
-| `khouwledge` | - (외부 저장소 [khouwledge-plugin](https://github.com/JuyeongYi/khouwledge-plugin), khouwledge MCP 서버 연결) | 스킬 `khouwledge-query`, `khouwledge-judge` |
 
 ## 툴과 어긋나지 않게
 

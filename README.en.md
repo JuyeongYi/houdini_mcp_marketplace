@@ -40,6 +40,15 @@ Installed copies update only when the `version` in `plugin.json` changes. **Bump
 Plugins that held only skills (sop, vex, mat, lop, hda, rig, chop, io, cop, top, groom) were removed from the
 catalog. If you installed one, remove it, e.g. `/plugin uninstall houdini-mcp-sop@houdini-mcp`.
 
+The `khouwledge` plugin was removed from the catalog too. Install it from its own marketplace,
+[khouwledge-plugin](https://github.com/JuyeongYi/khouwledge-plugin):
+
+```text
+/plugin uninstall khouwledge@houdini-mcp
+/plugin marketplace add JuyeongYi/khouwledge-plugin
+/plugin install khouwledge@khouwledge
+```
+
 ## Plugins
 
 ```
